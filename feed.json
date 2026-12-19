@@ -5,11 +5,138 @@
     "home_page_url": "https://Rocky0720.github.io/blog",
     "feed_url": "https://Rocky0720.github.io/blog/feed.json",
     "user_comment": "",
-    "icon": "https://Rocky0720.github.io/blog/media/website/Wei-Xin-Tu-Pian_20261219123523_119_22.png",
+    "icon": "https://Rocky0720.github.io/blog/media/website/o11ama-2.jpg",
     "author": {
         "name": "o11ama 关启合"
     },
     "items": [
+        {
+            "id": "https://Rocky0720.github.io/blog/gong-ju-xi-lie/",
+            "url": "https://Rocky0720.github.io/blog/gong-ju-xi-lie/",
+            "title": "工具系列！！！",
+            "summary": "这里是o11ama的工具系列集成文章，o11ama工具为了跟高效率，更小体积而生！ 目前的成熟工具有运费计算器噢，感谢使用 Ver 2.2.11（New） Ver 2.2.10 Beta Ver 2.2.9 Beta Ver 2.2.8 Ver 2.2.7 Ver 2.2.6 Aero Ver 2.2.5 Beta&hellip;",
+            "content_html": "<h1><strong>这里是o11ama的工具系列集成文章，o11ama工具为了跟高效率，更小体积而生！</strong></h1>\n<p>目前的成熟工具有运费计算器噢，感谢使用</p>\n<ul style=\"list-style-type: circle;\">\n<li style=\"font-weight: bold;\"><strong><a href=\"https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver2211/\">Ver 2.2.11（New）</a></strong></li>\n<li><s><a href=\"https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver2210-beta/\" target=\"_blank\" rel=\"noopener noreferrer\">Ver 2.2.10 Beta</a></s></li>\n<li><s><a href=\"https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver229-beta/\">Ver 2.2.9 Beta</a></s></li>\n<li><a href=\"https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver228/\">Ver 2.2.8</a></li>\n<li><a href=\"https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver227/\">Ver 2.2.7</a></li>\n<li><a href=\"https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver226-aero/\">Ver 2.2.6 Aero</a></li>\n<li><s><a href=\"https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver225-beta/\">Ver 2.2.5 Beta</a></s></li>\n<li><a href=\"https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver201/\">Ver 2.2.1</a></li>\n</ul>",
+            "author": {
+                "name": "o11ama 关启合"
+            },
+            "tags": [
+                   "工具"
+            ],
+            "date_published": "2026-12-19T16:20:49+08:00",
+            "date_modified": "2026-12-19T16:29:54+08:00"
+        },
+        {
+            "id": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver2211/",
+            "url": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver2211/",
+            "title": "工具系列 运费计算器Ver2.2.11",
+            "summary": "更新！工具系列 运费计算器Ver2.2.11 构建于2026/12/19 已修复钉子消失：将图钉绘制放到自绘按钮本身，避免按钮的自绘流程跳过 Paint 事件；点击后会显示置顶状态并正常切换 TopMost。版本已更新为 2.2.11，编译及图标可见性、置顶切换、程序启动均验证通过。 这是本项目第一个完全完整版。未来可能面临着更多更新或者停更。敬请期待。 想要下载？点击下载工具系列 运费计算器Ver2.2.11",
+            "content_html": "<figure class=\"post__image post__image--wide\"><img loading=\"lazy\"  src=\"https://Rocky0720.github.io/blog/media/posts/8/file_0000000056fc8206843a4f414e73cf7f.png\" alt=\"\" width=\"2172\" height=\"724\" sizes=\"(max-width: 48em) 100vw, 768px\" srcset=\"https://Rocky0720.github.io/blog/media/posts/8/responsive/file_0000000056fc8206843a4f414e73cf7f-xs.png 300w ,https://Rocky0720.github.io/blog/media/posts/8/responsive/file_0000000056fc8206843a4f414e73cf7f-sm.png 480w ,https://Rocky0720.github.io/blog/media/posts/8/responsive/file_0000000056fc8206843a4f414e73cf7f-md.png 768w\"></figure>\n<p><strong>更新！工具系列 运费计算器Ver2.2.11 构建于2026/12/19</strong><br>已修复钉子消失：将图钉绘制放到自绘按钮本身，避免按钮的自绘流程跳过 Paint 事件；点击后会显示置顶状态并正常切换 TopMost。版本已更新为 2.2.11，编译及图标可见性、置顶切换、程序启动均验证通过。</p>\n<p><strong>这是本项目第一个完全完整版。未来可能面临着更多更新<s>或者停更</s>。敬请期待。</strong></p>\n<p>想要下载？点击<a href=\"https://github.com/Rocky0720/tools/releases/download/Ver2.2.11/FreightCalculator-v2.2.11-Aero.exe\">下载工具系列 运费计算器Ver2.2.11</a></p>\n<p> </p>",
+            "author": {
+                "name": "o11ama 关启合"
+            },
+            "tags": [
+                   "运费计算器",
+                   "工具"
+            ],
+            "date_published": "2026-12-19T16:09:37+08:00",
+            "date_modified": "2026-12-19T16:10:14+08:00"
+        },
+        {
+            "id": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver2210-beta/",
+            "url": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver2210-beta/",
+            "title": "工具系列 运费计算器Ver2.2.10 Beta",
+            "summary": "工具系列 运费计算器Ver2.2.10 Beta 构建于2026/12/19 已重做为方角 Windows 7 Aero 风格：移除了圆角裁切，14 个按钮采用矩形高光渐变、悬停/按下反馈；标题栏支持 Windows 7 DWM 毛玻璃，现代 Windows 使用清透渐变回退，避免黑底。计算器已移出冲突区域，放在复制格式输入框右侧，验证与相邻控件不重叠。2.2.10 EXE 已编译并通过启动、版本、Logo、布局检查。 ### 警告：本版本有严重Bug，基本不可用，请注意&hellip;",
+            "content_html": "<figure class=\"post__image post__image--wide\"><img loading=\"lazy\"  src=\"https://Rocky0720.github.io/blog/media/posts/7/file_0000000056fc8206843a4f414e73cf7f.png\" alt=\"\" width=\"2172\" height=\"724\" sizes=\"(max-width: 48em) 100vw, 768px\" srcset=\"https://Rocky0720.github.io/blog/media/posts/7/responsive/file_0000000056fc8206843a4f414e73cf7f-xs.png 300w ,https://Rocky0720.github.io/blog/media/posts/7/responsive/file_0000000056fc8206843a4f414e73cf7f-sm.png 480w ,https://Rocky0720.github.io/blog/media/posts/7/responsive/file_0000000056fc8206843a4f414e73cf7f-md.png 768w\"></figure>\n<p>工具系列 运费计算器Ver2.2.10 Beta 构建于2026/12/19<br>已重做为方角 Windows 7 Aero 风格：移除了圆角裁切，14 个按钮采用矩形高光渐变、悬停/按下反馈；标题栏支持 Windows 7 DWM 毛玻璃，现代 Windows 使用清透渐变回退，避免黑底。计算器已移出冲突区域，放在复制格式输入框右侧，验证与相邻控件不重叠。2.2.10 EXE 已编译并通过启动、版本、Logo、布局检查。<br><strong>### <em>警告：本版本有严重Bug，基本不可用，请注意</em></strong></p>\n<p>想要下载？点击<a href=\"https://github.com/Rocky0720/tools/releases/download/Ver2.2.10/FreightCalculator-v2.2.10-Aero-Glass.exe\">下载工具系列 运费计算器Ver2.2.10</a></p>",
+            "author": {
+                "name": "o11ama 关启合"
+            },
+            "tags": [
+                   "运费计算器",
+                   "工具"
+            ],
+            "date_published": "2026-12-19T16:06:03+08:00",
+            "date_modified": "2026-12-19T16:10:20+08:00"
+        },
+        {
+            "id": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver229-beta/",
+            "url": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver229-beta/",
+            "title": "工具系列 运费计算器Ver2.2.9 Beta",
+            "summary": "工具系列 运费计算器Ver2.2.9 Beta 构建！ 已完成界面优化：主窗体、按钮、输入框、列表、选项卡及 README/编辑窗口等 24 个控件的边角均已设为圆角，并验证弹窗和编辑器的圆角区域正常。计算器按钮已移至多件列表下方的空白区域并放大至 220×48；复制格式下方新增浅灰说明“$$”会替换为运费金额。已编译并验证 2.2.9 版本可启动。 ### 警告！！！本版本存在严重Bug，请酌情使用 想要下载？点击下载工具系列 运费计算器Ver2.2.9 Beta",
+            "content_html": "<figure class=\"post__image post__image--wide\"><img loading=\"lazy\"  src=\"https://Rocky0720.github.io/blog/media/posts/6/file_0000000056fc8206843a4f414e73cf7f.png\" alt=\"\" width=\"2172\" height=\"724\" sizes=\"(max-width: 48em) 100vw, 768px\" srcset=\"https://Rocky0720.github.io/blog/media/posts/6/responsive/file_0000000056fc8206843a4f414e73cf7f-xs.png 300w ,https://Rocky0720.github.io/blog/media/posts/6/responsive/file_0000000056fc8206843a4f414e73cf7f-sm.png 480w ,https://Rocky0720.github.io/blog/media/posts/6/responsive/file_0000000056fc8206843a4f414e73cf7f-md.png 768w\"></figure>\n<p>工具系列 运费计算器Ver2.2.9 Beta 构建！<br>已完成界面优化：主窗体、按钮、输入框、列表、选项卡及 README/编辑窗口等 24 个控件的边角均已设为圆角，并验证弹窗和编辑器的圆角区域正常。计算器按钮已移至多件列表下方的空白区域并放大至 220×48；复制格式下方新增浅灰说明“$$”会替换为运费金额。已编译并验证 2.2.9 版本可启动。<br><strong>### <em>警告！！！本版本存在严重Bug，请酌情使用</em></strong></p>\n<p>想要下载？点击<a href=\"https://github.com/Rocky0720/tools/releases/download/Ver2.2.9_Beta/FreightCalculator-v2.2.9-rounded.exe\">下载工具系列 运费计算器Ver2.2.9 Beta</a></p>",
+            "author": {
+                "name": "o11ama 关启合"
+            },
+            "tags": [
+                   "运费计算器",
+                   "工具"
+            ],
+            "date_published": "2026-12-19T16:04:30+08:00",
+            "date_modified": "2026-12-19T16:10:25+08:00"
+        },
+        {
+            "id": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver228/",
+            "url": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver228/",
+            "title": "工具系列 运费计算器Ver2.2.8",
+            "summary": "想要下载？点击下载工具系列 运费计算器Ver2.2.8",
+            "content_html": "<p> </p>\n<figure class=\"post__image post__image--wide\"><img loading=\"lazy\"  src=\"https://Rocky0720.github.io/blog/media/posts/5/file_0000000056fc8206843a4f414e73cf7f.png\" alt=\"\" width=\"2172\" height=\"724\" sizes=\"(max-width: 48em) 100vw, 768px\" srcset=\"https://Rocky0720.github.io/blog/media/posts/5/responsive/file_0000000056fc8206843a4f414e73cf7f-xs.png 300w ,https://Rocky0720.github.io/blog/media/posts/5/responsive/file_0000000056fc8206843a4f414e73cf7f-sm.png 480w ,https://Rocky0720.github.io/blog/media/posts/5/responsive/file_0000000056fc8206843a4f414e73cf7f-md.png 768w\"></figure>**工具系列 运费计算器Ver2.2.8更新！**构建于2026/12/18 已将 Assembly、File、Informational 版本元数据统一更新为 2.2.8；基于程序内原始高分辨率 Logo 重制了含 16、24、32、48、64、128、256 像素规格的图标，并重新编译进 EXE。已验证版本元数据、内嵌 Logo 资源及图标有效，程序正常启动。</p>\n<p>想要下载？点击<a href=\"https://github.com/Rocky0720/tools/releases/download/Versus2.2.8/FreightCalculator-v2.2.8.exe\">下载工具系列 运费计算器Ver2.2.8</a></p>",
+            "author": {
+                "name": "o11ama 关启合"
+            },
+            "tags": [
+                   "运费计算器",
+                   "工具"
+            ],
+            "date_published": "2026-12-19T16:03:01+08:00",
+            "date_modified": "2026-12-19T16:10:30+08:00"
+        },
+        {
+            "id": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver227/",
+            "url": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver227/",
+            "title": "工具系列 运费计算器Ver2.2.7",
+            "summary": "工具系列 运费计算器Ver2.2.7正式版 构建与 2026/12/18 已修正计费颜色：选择“重量”或“体积”时，重量/体积指示均使用默认文字色；只有“重量+体积”模式才以红色标出较大的计费依据、灰色标出另一项。已针对三种模式及重量/体积谁较大分别运行验证。 想要下载？点击下载工具系列 运费计算器Ver2.2.7",
+            "content_html": "<figure class=\"post__image post__image--wide\"><img loading=\"lazy\"  src=\"https://Rocky0720.github.io/blog/media/posts/3/file_0000000056fc8206843a4f414e73cf7f.png\" alt=\"\" width=\"2172\" height=\"724\" sizes=\"(max-width: 48em) 100vw, 768px\" srcset=\"https://Rocky0720.github.io/blog/media/posts/3/responsive/file_0000000056fc8206843a4f414e73cf7f-xs.png 300w ,https://Rocky0720.github.io/blog/media/posts/3/responsive/file_0000000056fc8206843a4f414e73cf7f-sm.png 480w ,https://Rocky0720.github.io/blog/media/posts/3/responsive/file_0000000056fc8206843a4f414e73cf7f-md.png 768w\"></figure>\n<p><strong>工具系列 运费计算器Ver2.2.7正式版</strong> 构建与 2026/12/18 已修正计费颜色：选择“重量”或“体积”时，重量/体积指示均使用默认文字色；只有“重量+体积”模式才以红色标出较大的计费依据、灰色标出另一项。已针对三种模式及重量/体积谁较大分别运行验证。</p>\n<p>想要下载？点击<a href=\"https://github.com/Rocky0720/tools/releases/download/Ver2.2.7/FreightCalculator-v2.2.7-colorfix.exe\">下载工具系列 运费计算器Ver2.2.7</a></p>",
+            "author": {
+                "name": "o11ama 关启合"
+            },
+            "tags": [
+                   "运费计算器",
+                   "工具"
+            ],
+            "date_published": "2026-12-19T15:57:00+08:00",
+            "date_modified": "2026-12-19T16:11:35+08:00"
+        },
+        {
+            "id": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver226-aero/",
+            "url": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver226-aero/",
+            "title": "工具系列 运费计算器Ver2.2.6 Aero",
+            "summary": "工具系列 运费计算器Ver2.2.6 Aero 构建于2026/12/18 已完成并发布：程序按钮改用 Windows Aero 原生主题；体积行旁新增“计算器”按钮；确认机型后焦点自动跳至数量框并全选默认值；调整控件间距避免遮挡，保留立方米显示。已重建 2.2.5 并验证桌面版可启动，Logo 资源正常。 这是正式版 想要下载？点击下载工具系列 运费计算器Ver2.2.6 Aero",
+            "content_html": "<figure class=\"post__image post__image--wide\"><img loading=\"lazy\"  src=\"https://Rocky0720.github.io/blog/media/posts/4/file_0000000056fc8206843a4f414e73cf7f-2.png\" alt=\"\" width=\"2172\" height=\"724\" sizes=\"(max-width: 48em) 100vw, 768px\" srcset=\"https://Rocky0720.github.io/blog/media/posts/4/responsive/file_0000000056fc8206843a4f414e73cf7f-2-xs.png 300w ,https://Rocky0720.github.io/blog/media/posts/4/responsive/file_0000000056fc8206843a4f414e73cf7f-2-sm.png 480w ,https://Rocky0720.github.io/blog/media/posts/4/responsive/file_0000000056fc8206843a4f414e73cf7f-2-md.png 768w\"></figure>\n<p>工具系列 运费计算器Ver2.2.6 Aero 构建于2026/12/18<br>已完成并发布：程序按钮改用 Windows Aero 原生主题；体积行旁新增“计算器”按钮；确认机型后焦点自动跳至数量框并全选默认值；调整控件间距避免遮挡，保留立方米显示。已重建 2.2.5 并验证桌面版可启动，Logo 资源正常。<br>这是正式版</p>\n<p>想要下载？点击<a href=\"https://github.com/Rocky0720/tools/releases/download/Ver2.2.6_Aero/FreightCalculator-v2.2.6-Aero.exe\">下载工具系列 运费计算器Ver2.2.6 Aero</a></p>",
+            "author": {
+                "name": "o11ama 关启合"
+            },
+            "tags": [
+                   "运费计算器",
+                   "工具"
+            ],
+            "date_published": "2026-12-19T15:56:58+08:00",
+            "date_modified": "2026-12-19T16:10:34+08:00"
+        },
+        {
+            "id": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver225-beta/",
+            "url": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver225-beta/",
+            "title": "工具系列 运费计算器Ver2.2.5 Beta",
+            "summary": "已完成 Material Design 风格优化并验证：统一圆角蓝色按钮、悬停/按下涟漪动画、窗口淡入、搜索结果展开/收起动画、计费面板移动动画；标题栏图钉、最小化、最大化、关闭按钮在窗口缩放后仍保持对齐。已检查关键控件边界，修正了搜索列表高度动画和最大化后标题栏按钮位置；README、三种计费方式、单位转换、锁定设置回退均通过验证。已启用优化编译，桌面版本已更新 注意：本版本阴影部分仍有bug，若介意请勿使用 想要下载？点击下载工具系列 运费计算器Ver2.2.5 Beta",
+            "content_html": "<figure class=\"post__image post__image--wide\"><img loading=\"lazy\"  src=\"https://Rocky0720.github.io/blog/media/posts/2/file_0000000056fc8206843a4f414e73cf7f-2.png\" alt=\"\" width=\"2172\" height=\"724\" sizes=\"(max-width: 48em) 100vw, 768px\" srcset=\"https://Rocky0720.github.io/blog/media/posts/2/responsive/file_0000000056fc8206843a4f414e73cf7f-2-xs.png 300w ,https://Rocky0720.github.io/blog/media/posts/2/responsive/file_0000000056fc8206843a4f414e73cf7f-2-sm.png 480w ,https://Rocky0720.github.io/blog/media/posts/2/responsive/file_0000000056fc8206843a4f414e73cf7f-2-md.png 768w\"></figure>\n<p>已完成 Material Design 风格优化并验证：统一圆角蓝色按钮、悬停/按下涟漪动画、窗口淡入、搜索结果展开/收起动画、计费面板移动动画；标题栏图钉、最小化、最大化、关闭按钮在窗口缩放后仍保持对齐。已检查关键控件边界，修正了搜索列表高度动画和最大化后标题栏按钮位置；README、三种计费方式、单位转换、锁定设置回退均通过验证。已启用优化编译，桌面版本已更新<br><strong>注意：本版本阴影部分仍有</strong><strong>bug，</strong><s><strong>若介意</strong></s><span style=\"text-decoration: underline;\"><strong>请勿使用</strong></span></p>\n<p>想要下载？点击下载<a href=\"https://github.com/Rocky0720/tools/releases/download/Ver2.2.5_Beta/FreightCalculator-v2.2.5.exe\" target=\"_blank\" rel=\"noopener noreferrer\">工具系列 运费计算器Ver2.2.5 Beta</a></p>",
+            "author": {
+                "name": "o11ama 关启合"
+            },
+            "tags": [
+                   "运费计算器",
+                   "工具"
+            ],
+            "date_published": "2026-12-19T15:52:17+08:00",
+            "date_modified": "2026-12-19T16:09:47+08:00"
+        },
         {
             "id": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver201/",
             "url": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver201/",
