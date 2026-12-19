@@ -3,12 +3,39 @@
     <title>中心</title>
     <link href="https://Rocky0720.github.io/blog/feed.xml" rel="self" />
     <link href="https://Rocky0720.github.io/blog" />
-    <updated>2026-12-19T18:49:39+08:00</updated>
+    <updated>2026-12-19T23:21:08+08:00</updated>
     <author>
         <name>o11ama 关启合</name>
     </author>
     <id>https://Rocky0720.github.io/blog</id>
 
+    <entry>
+        <title>工具系列 便携式下载器 Version 2.0.1</title>
+        <author>
+            <name>o11ama 关启合</name>
+        </author>
+        <link href="https://Rocky0720.github.io/blog/gong-ju-xi-lie-bian-xi-shi-xia-zai-qi-version-201/"/>
+        <id>https://Rocky0720.github.io/blog/gong-ju-xi-lie-bian-xi-shi-xia-zai-qi-version-201/</id>
+            <category term="工具"/>
+            <category term="下载器"/>
+
+        <updated>2026-12-19T23:19:23+08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    ### 工具系列 便携式下载器 Version 2.0.1 全新发布！ 构建于2026/12/19 o11ama制作 全部文件来自于外链和Github链接 旨在更快捷迅速的下载和存储文件 适合新手使用 不再限制同时处理的软件数量；默认按 100 Mbps（约 12.5 MB/s）线路上限，每秒统计一次所有在线任务的实际接收速度，低于上限就继续启动下一个，带宽上限可在下载页调整。单文件现在约 275 KiB，远低于 10 MB；发布构建和启动检查通过。为达到这个体积，改为依赖目标电脑已安装的&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <figure class="post__image post__image--wide"><img loading="lazy"  src="https://Rocky0720.github.io/blog/media/posts/10/file_0000000056fc8206843a4f414e73cf7f-2.png" alt="" width="2172" height="724" sizes="(max-width: 48em) 100vw, 768px" srcset="https://Rocky0720.github.io/blog/media/posts/10/responsive/file_0000000056fc8206843a4f414e73cf7f-2-xs.png 300w ,https://Rocky0720.github.io/blog/media/posts/10/responsive/file_0000000056fc8206843a4f414e73cf7f-2-sm.png 480w ,https://Rocky0720.github.io/blog/media/posts/10/responsive/file_0000000056fc8206843a4f414e73cf7f-2-md.png 768w"></figure>
+<p class="msg--highlight msg--info msg msg--success"><strong>### 工具系列 便携式下载器 Version 2.0.1 全新发布！</strong><br>构建于2026/12/19 o11ama制作<br>全部文件来自于外链和Github链接<br>旨在更快捷迅速的下载和存储文件<br><s>适合新手使用</s></p>
+<hr>
+<h4><span style="color: rgb(22, 145, 121);"><em>以下是更新日志</em></span></h4>
+<p class="msg msg--highlight">不再限制同时处理的软件数量；默认按 100 Mbps（约 12.5 MB/s）线路上限，每秒统计一次所有在线任务的实际接收速度，低于上限就继续启动下一个，带宽上限可在下载页调整。单文件现在约 275 KiB，远低于 10 MB；发布构建和启动检查通过。为达到这个体积，改为依赖目标电脑已安装的 .NET 8 Desktop Runtime；未安装时需要先安装运行库。HTTP 分段连接仍保留 64 个全局并发上限，这与软件任务数量上限不同。<br>2026/12/19 Powered by o11ama😀</p>
+<p>想要下载？点击<span style="text-decoration: underline;"><a href="https://github.com/Rocky0720/tools/releases/download/EZdownloader/SoftwareDownloader.exe" target="_blank" rel="noopener noreferrer">下载工具系列 便携式下载器 Version 2.0.1</a></span></p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>工具系列！！！</title>
         <author>
@@ -40,7 +67,8 @@
 <li><a href="https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver227/">Ver 2.2.7</a></li>
 <li><a href="https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver226-aero/">Ver 2.2.6 Aero</a></li>
 <li><s><a href="https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver225-beta/">Ver 2.2.5 Beta</a></s></li>
-<li><a href="https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver201/">Ver 2.2.1</a></li>
+<li><a href="https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver201/">Ver 2.2.1</a><br><strong>工具系列 便携式下载器 全新发布！</strong></li>
+<li><a href="https://Rocky0720.github.io/blog/gong-ju-xi-lie-bian-xi-shi-xia-zai-qi-version-201/">Ver 2.0.1</a></li>
 </ul>
             ]]>
         </content>
