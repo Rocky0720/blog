@@ -1,0 +1,27 @@
+{
+    "version": "https://jsonfeed.org/version/1",
+    "title": "时代",
+    "description": "",
+    "home_page_url": "https://Rocky0720.github.io/blog",
+    "feed_url": "https://Rocky0720.github.io/blog/feed.json",
+    "user_comment": "",
+    "author": {
+        "name": "o11ama 关启合"
+    },
+    "items": [
+        {
+            "id": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver201/",
+            "url": "https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver201/",
+            "title": "工具系列 运费计算器Ver2.0.1",
+            "summary": "DongjiProductFreightTool-v2.0.1-fixed.exe 开始存档！运费计算器，Ver2.0.1 已完成体积计量升级并生成 2.0.1：商品修改增加长、宽、高（厘米），运费修改可设置体积除率（默认 12000）；计算会取实际重量与体积重量中的较大值，累加商品也按此规则汇总。选择商品后会显示实际重量、长×宽×高及等效重量，并以红/灰突出实际计费依据；缺少体积时仍按实际重量计算并提示“缺少体积信息，请查证体积！”，复制内容不受影响。已验证旧资料迁移、编辑保存、累计计算、缺失体积和 2.0.1 元数据。 点击下载&nbsp;运费计算器&nbsp; Ver2.0.1",
+            "content_html": "\n  <ul>\n    <li>DongjiProductFreightTool-v2.0.1-fixed.exe</li>\n  </ul>\n\n    <h2 id=\"kai-shi-cun-dangyun-fei-ji-suan-qiver201\">\n      开始存档！运费计算器，Ver2.0.1\n    </h2>\n\n  <p>\n    已完成体积计量升级并生成 2.0.1：商品修改增加长、宽、高（厘米），运费修改可设置体积除率（默认 12000）；计算会取实际重量与体积重量中的较大值，累加商品也按此规则汇总。选择商品后会显示实际重量、长×宽×高及等效重量，并以红/灰突出实际计费依据；缺少体积时仍按实际重量计算并提示“缺少体积信息，请查证体积！”，复制内容不受影响。已验证旧资料迁移、编辑保存、累计计算、缺失体积和 2.0.1 元数据。\n  </p>\n\n  <p>\n    点击下载&nbsp;<a href=\"https://github.com/Rocky0720/tools/releases/download/Ver2.0.1_Beta/DongjiProductFreightTool-v2.0.1-fixed.exe\" title=\"下载运费计算器 Ver2.0.1\" target=\"_blank\">运费计算器&nbsp; Ver2.0.1</a>\n  </p>",
+            "author": {
+                "name": "o11ama 关启合"
+            },
+            "tags": [
+            ],
+            "date_published": "2026-12-19T11:25:33+08:00",
+            "date_modified": "2026-12-19T11:25:33+08:00"
+        }
+    ]
+}
