@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xmlns:media="http://search.yahoo.com/mrss/">
-    <title>时代</title>
+    <title>中心</title>
     <link href="https://Rocky0720.github.io/blog/feed.xml" rel="self" />
     <link href="https://Rocky0720.github.io/blog" />
-    <updated>2026-12-19T11:25:33+08:00</updated>
+    <updated>2026-12-19T11:32:18+08:00</updated>
     <author>
         <name>o11ama 关启合</name>
     </author>
@@ -16,6 +16,8 @@
         </author>
         <link href="https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver201/"/>
         <id>https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver201/</id>
+            <category term="运费计算器"/>
+            <category term="工具"/>
 
         <updated>2026-12-19T11:25:33+08:00</updated>
             <summary type="html">

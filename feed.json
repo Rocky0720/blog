@@ -1,10 +1,11 @@
 {
     "version": "https://jsonfeed.org/version/1",
-    "title": "时代",
+    "title": "中心",
     "description": "",
     "home_page_url": "https://Rocky0720.github.io/blog",
     "feed_url": "https://Rocky0720.github.io/blog/feed.json",
     "user_comment": "",
+    "icon": "https://Rocky0720.github.io/blog/media/website/Wei-Xin-Tu-Pian_20261219123523_119_22.png",
     "author": {
         "name": "o11ama 关启合"
     },
@@ -19,9 +20,11 @@
                 "name": "o11ama 关启合"
             },
             "tags": [
+                   "运费计算器",
+                   "工具"
             ],
             "date_published": "2026-12-19T11:25:33+08:00",
-            "date_modified": "2026-12-19T11:25:33+08:00"
+            "date_modified": "2026-12-19T11:32:18+08:00"
         }
     ]
 }

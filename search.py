@@ -19,7 +19,7 @@ def scanfile(path: Path, content) -> dict:
     title = title.get_text() if title else path.stem
     return {
         "title": title,
-        "path": path.relative_to(root).__str__(),
+        "path": path.relative_to (root).as_posix (),
         "text": textlist
     }
 
