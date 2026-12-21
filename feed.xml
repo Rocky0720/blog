@@ -3,12 +3,35 @@
     <title>中心</title>
     <link href="https://Rocky0720.github.io/blog/feed.xml" rel="self" />
     <link href="https://Rocky0720.github.io/blog" />
-    <updated>2026-12-19T23:21:08+08:00</updated>
+    <updated>2026-12-21T21:35:32+08:00</updated>
     <author>
         <name>o11ama 关启合</name>
     </author>
     <id>https://Rocky0720.github.io/blog</id>
 
+    <entry>
+        <title>26/12/21</title>
+        <author>
+            <name>o11ama 关启合</name>
+        </author>
+        <link href="https://Rocky0720.github.io/blog/261221/"/>
+        <id>https://Rocky0720.github.io/blog/261221/</id>
+
+        <updated>2026-12-21T21:35:32+08:00</updated>
+            <summary type="html">
+                <![CDATA[
+                    胡鑫淼同学你到底要怎样，我不认为不理我的借口可以是看小说，为什么看小说还可以给别人朋友圈点赞。你让我彻底失望了，你就是养鱼。 今天拍了超帅的lmp，我们的校园生活还有一个月就要结束了。哎。希望明天会更好吧。 关启合你觉得你到底为了什么而活？人？事？物？我认为人一旦陷入虚无主义就很容易变得消亡 懿总我爱你！好恶俗！
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                <p>胡鑫淼同学你到底要怎样，我不认为不理我的借口可以是看小说，为什么看小说还可以给别人朋友圈点赞。你让我彻底失望了，你就是养鱼。</p>
+<p>今天拍了超帅的lmp，我们的校园生活还有一个月就要结束了。哎。希望明天会更好吧。</p>
+<p>关启合你觉得你到底为了什么而活？人？事？物？我认为人一旦陷入虚无主义就很容易变得消亡</p>
+<h2><strong>懿总我爱你！好恶俗！</strong></h2>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>工具系列 便携式下载器 Version 2.0.1</title>
         <author>
@@ -240,43 +263,6 @@
                 <figure class="post__image post__image--wide"><img loading="lazy"  src="https://Rocky0720.github.io/blog/media/posts/2/file_0000000056fc8206843a4f414e73cf7f-2.png" alt="" width="2172" height="724" sizes="(max-width: 48em) 100vw, 768px" srcset="https://Rocky0720.github.io/blog/media/posts/2/responsive/file_0000000056fc8206843a4f414e73cf7f-2-xs.png 300w ,https://Rocky0720.github.io/blog/media/posts/2/responsive/file_0000000056fc8206843a4f414e73cf7f-2-sm.png 480w ,https://Rocky0720.github.io/blog/media/posts/2/responsive/file_0000000056fc8206843a4f414e73cf7f-2-md.png 768w"></figure>
 <p>已完成 Material Design 风格优化并验证：统一圆角蓝色按钮、悬停/按下涟漪动画、窗口淡入、搜索结果展开/收起动画、计费面板移动动画；标题栏图钉、最小化、最大化、关闭按钮在窗口缩放后仍保持对齐。已检查关键控件边界，修正了搜索列表高度动画和最大化后标题栏按钮位置；README、三种计费方式、单位转换、锁定设置回退均通过验证。已启用优化编译，桌面版本已更新<br><strong>注意：本版本阴影部分仍有</strong><strong>bug，</strong><s><strong>若介意</strong></s><span style="text-decoration: underline;"><strong>请勿使用</strong></span></p>
 <p>想要下载？点击下载<a href="https://github.com/Rocky0720/tools/releases/download/Ver2.2.5_Beta/FreightCalculator-v2.2.5.exe" target="_blank" rel="noopener noreferrer">工具系列 运费计算器Ver2.2.5 Beta</a></p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>工具系列 运费计算器Ver2.0.1</title>
-        <author>
-            <name>o11ama 关启合</name>
-        </author>
-        <link href="https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver201/"/>
-        <id>https://Rocky0720.github.io/blog/gong-ju-xi-lie-yun-fei-ji-suan-qi-ver201/</id>
-            <category term="运费计算器"/>
-            <category term="工具"/>
-
-        <updated>2026-12-19T11:25:33+08:00</updated>
-            <summary type="html">
-                <![CDATA[
-                    DongjiProductFreightTool-v2.0.1-fixed.exe 开始存档！运费计算器，Ver2.0.1 已完成体积计量升级并生成 2.0.1：商品修改增加长、宽、高（厘米），运费修改可设置体积除率（默认 12000）；计算会取实际重量与体积重量中的较大值，累加商品也按此规则汇总。选择商品后会显示实际重量、长×宽×高及等效重量，并以红/灰突出实际计费依据；缺少体积时仍按实际重量计算并提示“缺少体积信息，请查证体积！”，复制内容不受影响。已验证旧资料迁移、编辑保存、累计计算、缺失体积和 2.0.1 元数据。 点击下载&nbsp;运费计算器&nbsp; Ver2.0.1
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                
-  <ul>
-    <li>DongjiProductFreightTool-v2.0.1-fixed.exe</li>
-  </ul>
-
-    <h2 id="kai-shi-cun-dangyun-fei-ji-suan-qiver201">
-      开始存档！运费计算器，Ver2.0.1
-    </h2>
-
-  <p>
-    已完成体积计量升级并生成 2.0.1：商品修改增加长、宽、高（厘米），运费修改可设置体积除率（默认 12000）；计算会取实际重量与体积重量中的较大值，累加商品也按此规则汇总。选择商品后会显示实际重量、长×宽×高及等效重量，并以红/灰突出实际计费依据；缺少体积时仍按实际重量计算并提示“缺少体积信息，请查证体积！”，复制内容不受影响。已验证旧资料迁移、编辑保存、累计计算、缺失体积和 2.0.1 元数据。
-  </p>
-
-  <p>
-    点击下载&nbsp;<a href="https://github.com/Rocky0720/tools/releases/download/Ver2.0.1_Beta/DongjiProductFreightTool-v2.0.1-fixed.exe" title="下载运费计算器 Ver2.0.1" target="_blank">运费计算器&nbsp; Ver2.0.1</a>
-  </p>
             ]]>
         </content>
     </entry>
