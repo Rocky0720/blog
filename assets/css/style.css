@@ -2,3 +2,10 @@
 /* o11ama banner: fit width, keep aspect ratio */
 #banner .image{height:auto!important;min-height:0!important;max-height:none!important}
 #banner .image img{width:100%!important;height:auto!important;object-fit:contain!important}
+
+/* page numbers + back button */
+.pagination .page-numbers{display:inline-flex;gap:.4em;margin-left:1em;vertical-align:middle}
+.pagination .page-num{display:inline-block;min-width:1.9em;padding:.15em .45em;border:1px solid #d2d7d9;border-radius:.375em;text-align:center;line-height:1.5}
+.pagination .page-num.current{background:var(--color);border-color:var(--color);color:#fff;font-weight:700}
+.back-btn{position:fixed;left:1em;bottom:1em;z-index:9999;padding:.55em 1.1em;border:0;border-radius:999px;background:var(--color);color:#fff!important;font-weight:700;box-shadow:0 .35em 1em rgba(0,0,0,.25)}
+.back-btn:hover{opacity:.88}
