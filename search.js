@@ -60,16 +60,16 @@ function searchtext() {
     var entries = []
 
     titleHits.forEach(function (item) {
-        entries.push('<h4><a href="' + item.path + '" class="resulttitle">' + highlight(item.title, kw) + '</a></h4>' +
-            '<em>-标题匹配</em><p class="showbox">' + escapeHTML((item.text || '').substring(0, 100)) + '</p>')
+        entries.push('<div class="result-item" data-href="' + item.path + '"><h4><a href="' + item.path + '" class="resulttitle">' + highlight(item.title, kw) + '</a></h4>' +
+            '<em>-标题匹配</em><p class="showbox">' + escapeHTML((item.text || '').substring(0, 100)) + '</p></div>')
     })
 
     textHits.forEach(function (hit) {
         var text = hit.post.text || ''
         var start = text.indexOf(kw) - 15
         if (start < 0) { start = 0 }
-        entries.push('<h4><a href="' + hit.post.path + '" class="resulttitle">' + escapeHTML(hit.post.title) + '</a></h4>' +
-            '<em>-' + hit.count + '个结果</em><p class="showbox">...' + highlight(text.substring(start, start + 100), kw) + '</p>')
+        entries.push('<div class="result-item" data-href="' + hit.post.path + '"><h4><a href="' + hit.post.path + '" class="resulttitle">' + escapeHTML(hit.post.title) + '</a></h4>' +
+            '<em>-' + hit.count + '个结果</em><p class="showbox">...' + highlight(text.substring(start, start + 100), kw) + '</p></div>')
     })
 
     var head = '<i>"' + escapeHTML(kw) + '"</i>'
@@ -87,3 +87,9 @@ if (searchQuery) {
     searchtext()
     input.focus()
 }
+
+// whole result clickable: click anywhere on a search result to open the post
+result.addEventListener('click', function (e) {
+    var item = e.target.closest('.result-item')
+    if (item && item.dataset.href) { window.location.href = item.dataset.href }
+})

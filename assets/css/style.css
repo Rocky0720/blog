@@ -19,3 +19,5 @@
   .pagination .page-num{min-width:1.55em;padding:.08em .32em;border-radius:.3em}
   .back-btn{left:.7em;bottom:.7em;padding:.45em .9em;font-size:.9rem}
 }
+
+.posts article{cursor:pointer}

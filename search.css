@@ -109,3 +109,5 @@ mark {
     overflow: hidden;
     margin: 2px !important
 }
+.result-item{cursor:pointer}
+.result-item:hover .resulttitle{text-decoration:underline}
