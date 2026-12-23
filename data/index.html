@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>访问统计 - o11ama's blog</title>
+<style>
+  body{font-family:-apple-system,"Segoe UI","Microsoft YaHei",sans-serif;margin:0;background:#f6f6f6;color:#222}
+  .wrap{max-width:760px;margin:0 auto;padding:24px 16px 48px}
+  h1{font-size:24px;margin:8px 0 4px}
+  .sub{color:#666;font-size:14px;margin-bottom:20px}
+  .cards{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:20px}
+  .card{flex:1 1 150px;background:#fff;border-radius:10px;padding:16px;box-shadow:0 1px 4px rgba(0,0,0,.08)}
+  .card .num{font-size:28px;font-weight:700;color:#c0392b}
+  .card .label{color:#666;font-size:13px;margin-top:4px}
+  .panel{background:#fff;border-radius:10px;padding:16px 20px;box-shadow:0 1px 4px rgba(0,0,0,.08);margin-bottom:16px}
+  .panel h2{font-size:17px;margin:0 0 12px}
+  table{width:100%;border-collapse:collapse;font-size:14px}
+  td{padding:7px 4px;border-bottom:1px solid #eee;vertical-align:top}
+  td.k{color:#666;width:130px;white-space:nowrap}
+  .note{color:#888;font-size:13px;line-height:1.7}
+  button{background:#c0392b;color:#fff;border:0;border-radius:8px;padding:9px 16px;font-size:14px;cursor:pointer}
+  button.ghost{background:#eee;color:#333;margin-left:8px}
+  a{color:#c0392b}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>访问统计</h1>
+  <div class="sub">本站用一个第一方 cookie 识别回访访客，记录浏览器、设备与 IP 推测地点用于统计，不跨站追踪。</div>
+
+  <div class="cards">
+    <div class="card"><div class="num" id="stat-total">—</div><div class="label">总访问次数</div></div>
+    <div class="card"><div class="num" id="stat-today">—</div><div class="label">今日访问次数</div></div>
+    <div class="card"><div class="num" id="stat-top-place">—</div><div class="label">访问最多地点</div></div>
+    <div class="card"><div class="num" id="stat-mine">—</div><div class="label">你的访问次数</div></div>
+  </div>
+  <div class="note" id="backend-note" style="margin-bottom:16px"></div>
+
+  <div class="panel">
+    <h2>你的设备信息（本次记录）</h2>
+    <table id="device-table"><tr><td class="k">状态</td><td>读取中…</td></tr></table>
+  </div>
+
+  <div class="panel">
+    <h2>隐私与控制</h2>
+    <p class="note">
+      浏览器出于安全限制，网页拿不到电脑 CPU 型号和主板品牌，只能拿到 CPU 核心数；
+      手机型号、显卡名称能识别多少取决于你的浏览器。IP 地点为数据库推测，可能有偏差。
+      汇总统计只展示次数与排行，不公开单个访客的 IP 明细。
+    </p>
+    <p>
+      <button id="opt-out">停止统计并删除我的 cookie</button>
+      <button class="ghost" id="opt-in" style="display:none">恢复统计</button>
+    </p>
+    <p class="note"><a href="https://Rocky0720.github.io/blog/">← 返回博客主页</a></p>
+  </div>
+</div>
+
+<script src="https://Rocky0720.github.io/blog/assets/tracker.js"></script>
+<script>
+(function () {
+  var STATS_ENDPOINT = ''; // 与 tracker.js 保持一致；填入后端后这里自动显示全站汇总
+  function esc(s){return String(s==null||s===''?'未知':s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+  function fmtTime(iso){
+    if(!iso) return '未知';
+    var d=new Date(iso);
+    return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')+' '+
+      String(d.getHours()).padStart(2,'0')+':'+String(d.getMinutes()).padStart(2,'0')+':'+String(d.getSeconds()).padStart(2,'0');
+  }
+  function render() {
+    var local = {};
+    try { local = JSON.parse(localStorage.getItem('blog_stats_local') || '{}'); } catch (e) {}
+    var r = local.last_record || {};
+    document.getElementById('stat-mine').textContent = local.visit_count || 0;
+    var place = [r.country, r.region, r.city].filter(Boolean).join(' ');
+    var rows = [
+      ['访客 ID', local.visitor_id || r.visitor_id],
+      ['是否新访客', r.is_new_visitor ? '是（首次访问）' : '否（回访）'],
+      ['浏览器', r.browser],
+      ['操作系统', r.os],
+      ['设备型号', r.device || '浏览器未提供'],
+      ['显卡', r.gpu || '浏览器未提供'],
+      ['CPU 核心数', r.cpu_cores],
+      ['设备内存(约)', r.device_memory_gb ? r.device_memory_gb + ' GB' : '浏览器未提供'],
+      ['屏幕分辨率', r.screen],
+      ['语言 / 时区', (r.language || '') + ' / ' + (r.timezone || '')],
+      ['IP 地址', r.ip || '查询中…'],
+      ['推测地点', place || '查询中…'],
+      ['运营商', r.isp],
+      ['首次访问', fmtTime(local.first_seen)],
+      ['最近访问', fmtTime(local.last_seen)],
+      ['当前页面', r.page]
+    ];
+    document.getElementById('device-table').innerHTML = rows.map(function (row) {
+      return '<tr><td class="k">' + esc(row[0]) + '</td><td>' + esc(row[1]) + '</td></tr>';
+    }).join('');
+    var optedOut = false;
+    try { optedOut = localStorage.getItem('blog_stats_opt_out') === '1'; } catch (e) {}
+    document.getElementById('opt-out').style.display = optedOut ? 'none' : '';
+    document.getElementById('opt-in').style.display = optedOut ? '' : 'none';
+  }
+  render();
+  setTimeout(render, 1500); // 等 IP 查询回来再刷新一次
+
+  if (STATS_ENDPOINT) {
+    fetch(STATS_ENDPOINT + (STATS_ENDPOINT.indexOf('?') >= 0 ? '&' : '?') + 'summary=1')
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d.total != null) document.getElementById('stat-total').textContent = d.total;
+        if (d.today != null) document.getElementById('stat-today').textContent = d.today;
+        if (d.top_place) document.getElementById('stat-top-place').textContent = d.top_place;
+      }).catch(function () {});
+  } else {
+    document.getElementById('backend-note').textContent =
+      '全站汇总（总次数 / 今日次数 / 最多地点）需要接入统计后端后显示；当前页面先展示你自己的设备与访问记录。';
+  }
+
+  document.getElementById('opt-out').addEventListener('click', function () {
+    try {
+      localStorage.setItem('blog_stats_opt_out', '1');
+      localStorage.removeItem('blog_stats_local');
+    } catch (e) {}
+    document.cookie = 'blog_visitor_id=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/; SameSite=Lax';
+    alert('已停止统计并删除 cookie，之后访问本站不会再记录。');
+    render();
+  });
+  document.getElementById('opt-in').addEventListener('click', function () {
+    try { localStorage.removeItem('blog_stats_opt_out'); } catch (e) {}
+    location.reload();
+  });
+})();
+</script>
+</body>
+</html>
