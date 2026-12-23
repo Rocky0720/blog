@@ -60,7 +60,8 @@
 <script src="https://Rocky0720.github.io/blog/assets/tracker.js"></script>
 <script>
 (function () {
-  var STATS_ENDPOINT = ''; // 与 tracker.js 保持一致；填入后端后这里自动显示全站汇总
+  var STATS_ENDPOINT = ''; // 自定义后端（可选）；全站汇总走 GoatCounter 计数接口
+  var GOATCOUNTER = 'https://rocky0720.goatcounter.com';
   function esc(s){return String(s==null||s===''?'未知':s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
   function fmtTime(iso){
     if(!iso) return '未知';
@@ -103,18 +104,23 @@
   render();
   setTimeout(render, 1500); // 等 IP 查询回来再刷新一次
 
-  if (STATS_ENDPOINT) {
-    fetch(STATS_ENDPOINT + (STATS_ENDPOINT.indexOf('?') >= 0 ? '&' : '?') + 'summary=1')
-      .then(function (r) { return r.json(); })
-      .then(function (d) {
-        if (d.total != null) document.getElementById('stat-total').textContent = d.total;
-        if (d.today != null) document.getElementById('stat-today').textContent = d.today;
-        if (d.top_place) document.getElementById('stat-top-place').textContent = d.top_place;
-      }).catch(function () {});
-  } else {
-    document.getElementById('backend-note').textContent =
-      '全站汇总（总次数 / 今日次数 / 最多地点）需要接入统计后端后显示；当前页面先展示你自己的设备与访问记录。';
+  // 全站汇总：GoatCounter visitor counter（需在 GoatCounter 设置里开启
+  // “Allow adding visitor counts on your website” 才会返回数据）
+  function gcCount(url, elId) {
+    fetch(url).then(function (r) { return r.json(); }).then(function (d) {
+      if (d && d.count != null) document.getElementById(elId).textContent = d.count;
+    }).catch(function () {});
   }
+  gcCount(GOATCOUNTER + '/counter/TOTAL.json', 'stat-total');
+  var today = new Date();
+  var todayStr = today.getFullYear() + '-' + String(today.getMonth() + 1).padStart(2, '0') + '-' + String(today.getDate()).padStart(2, '0');
+  gcCount(GOATCOUNTER + '/counter/TOTAL.json?start=' + todayStr, 'stat-today');
+  document.getElementById('stat-top-place').innerHTML =
+    '<a href="' + GOATCOUNTER + '" target="_blank" rel="noopener" style="font-size:16px">看面板</a>';
+  document.getElementById('backend-note').innerHTML =
+    '全站数据由 GoatCounter 统计：总次数与今日次数显示在上方卡片（计数接口有最长约 4 小时缓存）；' +
+    '访问最多地点、浏览器与设备排行在 <a href="' + GOATCOUNTER + '" target="_blank" rel="noopener">GoatCounter 面板</a> 里看。' +
+    '若卡片一直显示 —，请在 GoatCounter 设置中开启 “Allow adding visitor counts on your website”。';
 
   document.getElementById('opt-out').addEventListener('click', function () {
     try {
@@ -131,5 +137,5 @@
   });
 })();
 </script>
-</body>
+<script data-goatcounter="https://rocky0720.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script></body>
 </html>

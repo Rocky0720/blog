@@ -117,6 +117,16 @@
   window.__blogStatsRecord = record;
 
   function send(rec) {
+    // 设备信息作为 GoatCounter 事件上报（只报汇总类别，不报 IP 明细）
+    try {
+      var gc = window.goatcounter;
+      if (gc && gc.count) {
+        var slug = function (s) { return String(s || 'unknown').replace(/[^\w\u4e00-\u9fa5.-]+/g, '-').slice(0, 60); };
+        gc.count({ path: 'device/' + slug(rec.os) + '/' + slug(rec.device || rec.browser), event: true });
+        if (rec.gpu) gc.count({ path: 'gpu/' + slug(rec.gpu), event: true });
+        if (rec.city || rec.region) gc.count({ path: 'place/' + slug(rec.region) + '/' + slug(rec.city), event: true });
+      }
+    } catch (e) {}
     if (!STATS_ENDPOINT) return;
     try {
       var body = JSON.stringify(rec);
